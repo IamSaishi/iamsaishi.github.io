@@ -4,7 +4,7 @@ const SITE = {
   location: 'south africa',
   headline: 'The Best Defense.',
   headlineEm: 'Is Built Through Offense.',
-  tagline: 'Offensive security researcher focused on red teaming and bug bounty. I document what I break so defenders can fix it.',
+  tagline: 'I\'m a Offensive security researcher focused on red teaming and bug bounty. I document what I do in order for others to learn.',
   roles: ['Offensive Security', 'Pentester', 'Bug Bounty Hunter', 'CTF Player', 'Security Researcher'],
   email: 'saishithetengu@gmail.com',
   github: 'https://github.com/IamSaishi',
