@@ -13,70 +13,55 @@
     "url": ""
   },
   {
-    "company": "Example Company 2",
-    "platform": "Bugcrowd",
-    "year": "2026",
-    "bugs": 2,
-    "severity": "Critical",
-    "types": [
-      "SSRF"
-    ],
-    "logo": "assets/img/bounty/placeholder-2.svg",
-    "bg": "dark",
-    "url": ""
-  },
-  {
-    "company": "Example Company 3",
-    "platform": "Intigriti",
-    "year": "2025",
-    "bugs": 4,
-    "severity": "Medium",
-    "types": [
-      "XSS",
-      "Open redirect"
-    ],
-    "logo": "assets/img/bounty/placeholder-3.svg",
-    "bg": "dark",
-    "url": ""
-  },
-  {
-    "company": "Example Company 4",
-    "platform": "HackerOne",
-    "year": "2025",
+    "company": "U.S Department of Defense (DC3)",
+    "platform": "Hackerone",
+    "year": "2024",
     "bugs": 1,
-    "severity": "High",
-    "types": [
-      "Auth bypass"
-    ],
-    "logo": "assets/img/bounty/placeholder-4.svg",
-    "bg": "dark",
-    "url": ""
-  },
-  {
-    "company": "Example Company 5",
-    "platform": "Self-hosted VDP",
-    "year": "2025",
-    "bugs": 2,
     "severity": "Low",
     "types": [
-      "Info disclosure"
+      "Web"
     ],
-    "logo": "assets/img/bounty/placeholder-5.svg",
-    "bg": "dark",
+    "logo": "assets/img/bounty/DoD-logo.png",
+    "bg": "light",
     "url": ""
   },
   {
-    "company": "Example Company 6",
-    "platform": "Bugcrowd",
+    "company": "Coinbase",
+    "platform": "Hackerone",
     "year": "2024",
-    "bugs": 5,
-    "severity": "Medium",
+    "bugs": 1,
+    "severity": "Low",
     "types": [
-      "API misconfiguration",
-      "IDOR"
+      "Mobile"
     ],
-    "logo": "assets/img/bounty/placeholder-6.svg",
-    "bg": "dark",
+    "logo": "assets/img/bounty/coinbase-logo.png",
+    "bg": "light",
+    "url": ""
+  },
+  {
+    "company": "Ring",
+    "platform": "HackerOne",
+    "year": "2026",
+    "bugs": 1,
+    "severity": "Low",
+    "types": [
+      "Mobile"
+    ],
+    "logo": "assets/img/bounty/ring-logo.png",
+    "bg": "light",
+    "url": ""
+  },
+  {
+    "company": "Exness",
+    "platform": "Hackerone",
+    "year": "2025",
+    "bugs": 1,
+    "severity": "Low",
+    "types": [
+      "Mobile"
+    ],
+    "logo": "assets/img/bounty/exness-logo.png",
+    "bg": "light",
     "url": ""
   }
 ]
