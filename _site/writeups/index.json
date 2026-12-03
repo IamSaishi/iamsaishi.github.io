@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "example-ctf-web",
+    "title": "Login Portal \u2013 SQL injection auth bypass (sample)",
+    "type": "ctf",
+    "event": "ExampleCTF 2026",
+    "category": "web",
+    "difficulty": "Easy",
+    "date": "2026-11-28",
+    "status": "Sample",
+    "tags": [
+      "web",
+      "sqli"
+    ],
+    "summary": "A login form builds its query from raw input, so one quote bends it into logging in as admin."
+  },
+  {
+    "slug": "example-idor-acmewidget",
+    "title": "AcmeWidget \u2013 IDOR exposes other customers' invoices (sample)",
+    "date": "2026-11-20",
+    "severity": "High",
+    "cvss": "7.7",
+    "cve": "CVE-0000-00000",
+    "cwe": "CWE-639",
+    "status": "Sample",
+    "type": "research",
+    "ref": "R-001",
+    "tlp": "CLEAR",
+    "tags": [
+      "web",
+      "api",
+      "authz"
+    ],
+    "summary": "Any logged-in user can read any other customer's invoice by changing a number in the URL."
+  }
+]

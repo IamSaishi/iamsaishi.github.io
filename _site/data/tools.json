@@ -1,0 +1,26 @@
+[
+  {
+    "name": "example-recon-tool",
+    "description": "One line on what it does and the problem that made you build it.",
+    "lang": "Python",
+    "status": "active",
+    "tags": [
+      "recon",
+      "cli"
+    ],
+    "url": "https://github.com/YOUR-USER/example-recon-tool",
+    "date": "2026-11-10"
+  },
+  {
+    "name": "example-fuzzer",
+    "description": "Replace these samples with your own tools. Edit data/tools.json.",
+    "lang": "Go",
+    "status": "beta",
+    "tags": [
+      "fuzzing",
+      "api"
+    ],
+    "url": "https://github.com/YOUR-USER/example-fuzzer",
+    "date": "2026-10-22"
+  }
+]
