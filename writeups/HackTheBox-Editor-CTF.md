@@ -103,7 +103,7 @@ The directory fuzzing doesn't yield much. Navigating to `http://editor.htb/asset
 
 Clicking the **Docs** link in the navigation bar returns an error in the browser. Reviewing this request in the Burp Suite browser reveals a reference to a previously unknown subdomain.
 
-![Description](/img/HTB - Editor CTF - img1.png)
+![Description](img/HTB - Editor CTF - img1.png)
 
 ---
 
@@ -187,7 +187,7 @@ http://wiki.editor.htb/xwiki/bin/get/Main/SolrSearch?media=rss&text=%7D%7D%7D%7B
 
 Running this request returned the expected output of the `id` command on the target, confirming successful remote code execution.
 
-![Description](assets/HTB - Editor CTF - img3.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img1.png)
 
 Notice the yellow which contains the output of the `id` command on the target machine.
 
