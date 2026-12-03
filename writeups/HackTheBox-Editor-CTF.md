@@ -103,7 +103,7 @@ The directory fuzzing doesn't yield much. Navigating to `http://editor.htb/asset
 
 Clicking the **Docs** link in the navigation bar returns an error in the browser. Reviewing this request in the Burp Suite browser reveals a reference to a previously unknown subdomain.
 
-![Description](img/HTB - Editor CTF - img1.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img1.png)
 
 ---
 
@@ -117,7 +117,7 @@ echo "10.10.11.80 wiki.editor.htb" | sudo tee -a /etc/hosts
 
 We can then begin to manually enumerate the `wiki.editor.htb` endpoint.
 
-![Description](assets/HTB - Editor CTF - img2.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img2.png)
 
 **Key Observations:**
 - Full URL: `http://wiki.editor.htb/xwiki/bin/view/Main/`.
@@ -187,7 +187,7 @@ http://wiki.editor.htb/xwiki/bin/get/Main/SolrSearch?media=rss&text=%7D%7D%7D%7B
 
 Running this request returned the expected output of the `id` command on the target, confirming successful remote code execution.
 
-![Description](img/HTB%20-%20Editor%20CTF%20-%20img1.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img3.png)
 
 Notice the yellow which contains the output of the `id` command on the target machine.
 
@@ -274,7 +274,7 @@ Very nice stuff!
 
 I then tried these on SSH and the XWiki login page but no luck. 
 
-![Description](assets/HTB - Editor CTF - img4.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img4.png)
 
 I then returned to the reverse shell I had and decided to enumerate for more users by checking the `/home` folder.
 
@@ -329,11 +329,11 @@ ssh -L 19999:localhost:19999 oliver@editor.htb
 
 After setting up the local port forward, I then navigate to the `localhost:19999` service on my attacker machine and get the below web page:
 
-![Description](assets/HTB - Editor CTF - img5.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img5.png)
 
 This seems to be an instance of Netdata, a distributed, real-time observability platform that monitors metrics and logs from systems and applications. After manually enumerating the web application, I came across an alert that mentions a critical severity issue where an upgrade to a newer version needs to happen.
 
-![Description](assets/HTB - Editor CTF - img6.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img6.png)
 
 Seeing this, I made note of the version running (`Netdata v1.45.2`) and decided to look online for any vulnerabilities affecting this version. Research showed this version is vulnerable to **CVE-2024-32019**, a local privilege escalation bug. The vulnerability centers on `ndsudo`, a root-owned SUID binary. Although `ndsudo` restricts which external commands it runs, it uses the `PATH` environment variable insecurely, meaning an attacker can control where it looks for commands.
 
@@ -490,7 +490,7 @@ We are now ready to perform the exploit. I simply run the below command and get 
 
 We are root, and I'm able to get the root flag.
 
-![Description](assets/HTB - Editor CTF - img7.png)
+![Description](img/HTB%20-%20Editor%20CTF%20-%20img7.png)
 
 ---
 
