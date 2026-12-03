@@ -5,7 +5,7 @@ const SITE = {
   headline: 'Assume breach.',
   headlineEm: 'Then prove it.',
   tagline: 'Offensive security researcher focused on red teaming and bug bounty. I document what I break so defenders can fix it.',
-  roles: ['red team operator', 'penetration tester', 'bug bounty hunter', 'ctf player', 'tool builder'],
+  roles: ['Offfensive Security', 'Pentester', 'Bug Bounty Hunter', 'CTF Player', 'Security Researcher'],
   email: 'saishithetengu@gmail.com',
   github: 'https://github.com/IamSaishi',
   youtube: 'https://www.youtube.com/@IamSaishi',
