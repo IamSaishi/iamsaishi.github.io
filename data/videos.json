@@ -1,23 +1,16 @@
 [
   {
-    "id": "REPLACE_ME",
-    "title": "Sample: your first video title",
-    "date": "2026-11-25",
-    "description": "One line about the video. Put the 11-character YouTube ID in the id field to enable the embed.",
-    "thumb": "assets/img/video-placeholder.svg"
+    "id": "1",
+    "title": "AI Is Changing Hacking Forever...e",
+    "date": "2026-11-22",
+    "description": "AI is changing cybersecurity. In this video, I walk through PentAGI, an AI-powered penetration testing agent, showing how it works, its capabilities, and what it means for offensive security and defenders",
+    "thumb": "https://i.ytimg.com/vi/4aCfi3dP9fE/hq720.jpg?sqp=-oaymwErCOgCEMoBSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDLRTQPzMtnmso65xcjsWLH5t1YtQ"
   },
   {
-    "id": "REPLACE_ME",
-    "title": "Sample: a tool demo",
-    "date": "2026-10-30",
-    "description": "One line about the video. Put the 11-character YouTube ID in the id field to enable the embed.",
-    "thumb": "assets/img/video-placeholder.svg"
-  },
-  {
-    "id": "REPLACE_ME",
-    "title": "Sample: CTF walkthrough",
-    "date": "2026-10-05",
-    "description": "One line about the video. Put the 11-character YouTube ID in the id field to enable the embed.",
-    "thumb": "assets/img/video-placeholder.svg"
+    "id": "2",
+    "title": "Hackers Don’t Need Passwords Anymore",
+    "date": "2026-03-29",
+    "description": "In this video, we break down how exposed services can be abused to gain full server access, without brute force or complex exploits.",
+    "thumb": "https://i.ytimg.com/vi/o7NqZ_OoUno/hq720.jpg?sqp=-oaymwErCOgCEMoBSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDfCM0NL8wOT1x32p8oXjTjLmWqwA"
   }
 ]
