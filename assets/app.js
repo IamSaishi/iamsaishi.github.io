@@ -1,20 +1,20 @@
 const SITE = {
   handle: 'Saishi',
-  role: 'offensive security \u00b7 red team',
+  role: 'Offensive Security \u00b7 Red Team',
   location: 'south africa',
   headline: 'Assume breach.',
   headlineEm: 'Then prove it.',
   tagline: 'Offensive security researcher focused on red teaming and bug bounty. I document what I break so defenders can fix it.',
   roles: ['red team operator', 'penetration tester', 'bug bounty hunter', 'ctf player', 'tool builder'],
   email: 'saishithetengu@gmail.com',
-  github: 'https://github.com/YOUR-USER',
+  github: 'https://github.com/IamSaishi',
   youtube: 'https://www.youtube.com/@IamSaishi',
   repo: 'https://github.com/IamSaishi',
   emblem: '',
   about: {
     file: '0001',
     fields: [['designation', 'saishi'], ['function', 'offensive security'], ['focus', 'red teaming \u00b7 bug bounty'], ['origin', 'south africa'], ['status', 'active']],
-    bio: ['I am an Offensive Security researcher focused on red teaming. I hunt bugs in the wild, play CTFs, and build tools along the way. This blog is where I share my research, write-ups, and projects. I enjoy breaking down complex technologies to understand how they work, then finding creative ways to break them. I also have a keen interest in AI security, with a particular focus on Model Context Protocol (MCP) servers and their security implications.', 'HackTheBox - Certified Penetration Testing Specialist (ongoing)']
+    bio: ['I am an Offensive Security researcher focused on red teaming. I hunt bugs in the wild, play CTFs, and build tools along the way. This blog is where I share my research, write-ups, and projects. I enjoy breaking down complex technologies to understand how they work, then finding creative ways to break them. I also have a keen interest in AI security, with a particular focus on Model Context Protocol (MCP) servers and their security implications.']
   },
   notice: 'All testing was authorised. Findings are published after coordinated disclosure. Private findings are heavily redacted.'
 };
