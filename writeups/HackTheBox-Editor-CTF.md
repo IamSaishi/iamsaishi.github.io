@@ -6,7 +6,7 @@ category: Linux
 difficulty: Easy
 date: 2025-12-21
 status: Published
-tags: [xwiki, rce, cve-2025-24893, cve-2024-32019, privilege-escalation, linux]
+tags: [privilege-escalation, linux, HackTheBox]
 summary: An outdated XWiki instance yields RCE and reused credentials, then a PATH-hijacking bug in netdata's ndsudo escalates to root.
 ---
 
