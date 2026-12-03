@@ -8,15 +8,15 @@ const SITE = {
   roles: ['red team operator', 'penetration tester', 'bug bounty hunter', 'ctf player', 'tool builder'],
   email: 'saishithetengu@gmail.com',
   github: 'https://github.com/YOUR-USER',
-  youtube: 'https://www.youtube.com/@YOUR-CHANNEL',
-  repo: 'https://github.com/YOUR-USER/YOUR-REPO',
+  youtube: 'https://www.youtube.com/@IamSaishi',
+  repo: 'https://github.com/IamSaishi',
   emblem: '',
   about: {
     file: '0001',
     fields: [['designation', 'saishi'], ['function', 'offensive security'], ['focus', 'red teaming \u00b7 bug bounty'], ['origin', 'south africa'], ['status', 'active']],
-    bio: ['Offensive security researcher focused on red teaming. I hunt bugs in the wild, play CTFs and build tools along the way.', 'Add your background, certifications and what you are learning right now.']
+    bio: ['I am an Offensive Security researcher focused on red teaming. I hunt bugs in the wild, play CTFs, and build tools along the way. This blog is where I share my research, write-ups, and projects. I enjoy breaking down complex technologies to understand how they work, then finding creative ways to break them. I also have a keen interest in AI security, with a particular focus on Model Context Protocol (MCP) servers and their security implications.', 'HackTheBox - Certified Penetration Testing Specialist (ongoing)']
   },
-  notice: 'All testing was authorised. Findings are published after coordinated disclosure.'
+  notice: 'All testing was authorised. Findings are published after coordinated disclosure. Private findings are heavily redacted.'
 };
 const SECS = ['about', 'research', 'ctf', 'tools', 'bounty', 'youtube'];
 const $ = s => document.querySelector(s);
