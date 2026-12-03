@@ -9,7 +9,7 @@
       "Web"
     ],
     "logo": "assets/img/bounty/takealot-logo.png",
-    "bg": "light",
+    "bg": "dark",
     "url": ""
   },
   {
@@ -21,8 +21,8 @@
     "types": [
       "Web"
     ],
-    "logo": "assets/img/bounty/DoD-logo.png",
-    "bg": "light",
+    "logo": "assets/img/bounty/DoD-logo.jpg",
+    "bg": "dark",
     "url": ""
   },
   {
@@ -35,7 +35,7 @@
       "Mobile"
     ],
     "logo": "assets/img/bounty/coinbase-logo.png",
-    "bg": "light",
+    "bg": "dark",
     "url": ""
   },
   {
@@ -48,7 +48,7 @@
       "Mobile"
     ],
     "logo": "assets/img/bounty/ring-logo.png",
-    "bg": "light",
+    "bg": "dark",
     "url": ""
   },
   {
@@ -61,7 +61,7 @@
       "Mobile"
     ],
     "logo": "assets/img/bounty/exness-logo.png",
-    "bg": "light",
+    "bg": "dark",
     "url": ""
   }
 ]
