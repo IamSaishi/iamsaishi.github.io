@@ -499,7 +499,7 @@ We are root, and I'm able to get the root flag.
 - **user.txt** - obtained after SSH login as `oliver` via the credentials reused from the XWiki `hibernate.cfg.xml` configuration file.
 - **root.txt** - obtained after escalating to root via CVE-2024-32019 (`ndsudo` PATH hijacking), confirmed with both the Metasploit module and the manual method.
 
----
+
 
 ## Lessons learned
 
